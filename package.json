@@ -1,0 +1,11 @@
+{
+  "name": "nano-dns-mock",
+  "version": "1.0.0",
+  "description": "Zero-dependency RFC 1035 UDP/TCP mock DNS server and binary DNS packet encoder/decoder with HTTP control API",
+  "main": "src/dns.js",
+  "bin": { "nano-dns": "bin/cli.js" },
+  "scripts": { "test": "node --test tests/*.test.js" },
+  "keywords": ["dns", "mock", "udp", "tcp", "resolver", "rfc1035", "zero-dependency"],
+  "license": "MIT",
+  "engines": { "node": ">=20.0.0" }
+}
